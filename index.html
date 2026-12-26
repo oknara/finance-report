@@ -28,8 +28,12 @@
       line-height: 1.5;
     }
 
-    .container { max-width: 1400px; margin: 0 auto; }
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
 
+    /* Header */
     header {
       display: flex;
       flex-wrap: wrap;
@@ -43,69 +47,216 @@
       box-shadow: 0 1px 3px rgba(0,0,0,0.06);
       border: 1px solid var(--border);
     }
-    header h1 { margin: 0; font-size: 1.35rem; font-weight: 700; }
-    header p { margin: 4px 0 0; font-size: 0.875rem; color: var(--muted); }
-    .sync-status { font-size: 0.8rem; color: var(--success); font-weight: 600; margin-top: 4px; }
 
-    .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-    button, select, input { font-family: inherit; font-size: 0.875rem; }
+    header h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+
+    header p {
+      margin: 4px 0 0;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    button, select, input {
+      font-family: inherit;
+      font-size: 0.875rem;
+    }
+
     .btn {
-      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border);
-      background: #fff; color: var(--text); cursor: pointer; font-weight: 500; transition: all 0.15s;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      cursor: pointer;
+      font-weight: 500;
+      transition: all 0.15s;
     }
     .btn:hover { background: #f8fafc; }
-    .btn-primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
     .btn-primary:hover { background: var(--primary-hover); }
-    .btn-danger { color: var(--danger); border-color: #fecaca; }
+    .btn-danger {
+      color: var(--danger);
+      border-color: #fecaca;
+    }
     .btn-danger:hover { background: #fef2f2; }
 
+    /* Dashboard Grid */
     .dashboard {
-      display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 20px;
+      margin-bottom: 24px;
     }
-    @media (max-width: 980px) { .dashboard { grid-template-columns: 1fr; } }
+
+    @media (max-width: 980px) {
+      .dashboard { grid-template-columns: 1fr; }
+    }
 
     .card {
-      background: var(--card); border-radius: 14px; padding: 20px 24px;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.06); border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 14px;
+      padding: 20px 24px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+      border: 1px solid var(--border);
     }
+
     .card-title {
-      font-size: 1rem; font-weight: 700; margin: 0 0 14px;
-      display: flex; justify-content: space-between; align-items: center;
+      font-size: 1rem;
+      font-weight: 700;
+      margin: 0 0 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }
+
     .total-banner {
-      background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px;
-      padding: 14px 18px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
     }
     .total-banner .label { font-size: 0.9rem; color: #1e40af; font-weight: 600; }
     .total-banner .value { font-size: 1.5rem; color: #1d4ed8; font-weight: 800; }
 
-    .account-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
-    .account-item { border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; background: #f8fafc; }
-    .account-name { font-size: 0.85rem; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
-    .account-amount { font-size: 1.15rem; font-weight: 700; color: var(--text); }
-    .account-count { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
+    /* Account Summary Cards */
+    .account-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 12px;
+    }
 
-    .chart-wrapper { position: relative; height: 270px; display: flex; align-items: center; justify-content: center; }
+    .account-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      background: #f8fafc;
+    }
+    .account-name {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .account-amount {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .account-count {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
 
-    .table-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
-    .filter-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-    .filter-group select, .filter-group input { padding: 6px 10px; border-radius: 8px; border: 1px solid var(--border); background: #fff; }
+    /* Chart */
+    .chart-wrapper {
+      position: relative;
+      height: 270px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
 
-    .table-container { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
-    table { width: 100%; border-collapse: collapse; min-width: 1000px; background: #fff; }
-    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; font-size: 0.875rem; }
-    th { background: #f8fafc; font-weight: 600; color: #334155; white-space: nowrap; position: sticky; top: 0; }
+    /* Table Controls */
+    .table-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .filter-group select, .filter-group input {
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+
+    /* Table */
+    .table-container {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1000px;
+      background: #fff;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      font-size: 0.875rem;
+    }
+    th {
+      background: #f8fafc;
+      font-weight: 600;
+      color: #334155;
+      white-space: nowrap;
+      position: sticky;
+      top: 0;
+    }
     tr:hover td { background: #f8fafc; }
-    tr.done-row td { opacity: 0.55; background: #f1f5f9; }
+    tr.done-row td {
+      opacity: 0.55;
+      background: #f1f5f9;
+    }
 
     .cell-input {
-      width: 100%; padding: 5px 8px; border: 1px solid transparent; border-radius: 6px;
-      background: transparent; color: var(--text);
+      width: 100%;
+      padding: 5px 8px;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--text);
     }
-    .cell-input:hover, .cell-input:focus { border-color: #cbd5e1; background: #fff; outline: none; }
-    .cell-input.num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+    .cell-input:hover, .cell-input:focus {
+      border-color: #cbd5e1;
+      background: #fff;
+      outline: none;
+    }
+    .cell-input.num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+    }
 
-    .badge { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; white-space: nowrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
     .cat-보험 { background: #e0e7ff; color: #3730a3; }
     .cat-저축 { background: #d1fae5; color: #065f46; }
     .cat-주거 { background: #fef3c7; color: #92400e; }
@@ -117,15 +268,32 @@
     .cat-경조사비 { background: #f1f5f9; color: #334155; }
 
     .checkbox-cell { text-align: center; width: 52px; }
-    .checkbox-cell input[type="checkbox"] { width: 16px; height: 16px; cursor: pointer; }
+    .checkbox-cell input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
 
-    .del-btn { background: none; border: none; color: #94a3b8; cursor: pointer; font-size: 1rem; padding: 2px 6px; }
+    .del-btn {
+      background: none;
+      border: none;
+      color: #94a3b8;
+      cursor: pointer;
+      font-size: 1rem;
+      padding: 2px 6px;
+    }
     .del-btn:hover { color: var(--danger); }
 
     .drag-cell { width: 36px; text-align: center; padding-left: 6px; padding-right: 6px; }
     .drag-handle {
-      background: none; border: none; color: #94a3b8; cursor: grab; font-size: 1.1rem;
-      padding: 2px 6px; touch-action: none; user-select: none;
+      background: none;
+      border: none;
+      color: #94a3b8;
+      cursor: grab;
+      font-size: 1.1rem;
+      padding: 2px 6px;
+      touch-action: none;
+      user-select: none;
     }
     .drag-handle:hover, .drag-handle:focus-visible { color: var(--primary); }
     body.sorting, body.sorting * { cursor: grabbing !important; user-select: none; }
@@ -147,7 +315,12 @@
 
     tr.subtotal-row td { background: #eef2ff; font-weight: 700; border-bottom: 2px solid #c7d2fe; }
     tr.subtotal-row .subtotal-amount { text-align: right; white-space: nowrap; }
-    .helper-text { font-size: 0.8rem; color: var(--muted); margin-top: 10px; }
+
+    .helper-text {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
   </style>
 </head>
 <body>
@@ -156,19 +329,19 @@
       <div>
         <h1>부부 월별 고정지출 & 계좌이체 재무현황표</h1>
         <p>월급날 계좌별로 얼마씩 이체해야 하는지 한눈에 확인하고, 자동이체·결제일을 관리하세요.</p>
-        <div class="sync-status" id="syncStatus">Firebase 연결 중...</div>
       </div>
       <div class="header-actions">
         <label style="font-size:0.875rem; font-weight:600;">기준월:</label>
         <input type="month" id="monthPicker" class="btn" />
-        <button class="btn" id="exportCsvBtn">엑셀(CSV) 다운로드</button>
-        <button class="btn" id="exportJsonBtn">백업(JSON)</button>
-        <button class="btn" id="importBtn">불러오기</button>
-        <input type="file" id="importFile" accept=".json" style="display:none" />
-        <button class="btn btn-danger" id="resetBtn">초기화</button>
+        <button class="btn" onclick="exportCSV()">엑셀(CSV) 다운로드</button>
+        <button class="btn" onclick="exportJSON()">백업(JSON)</button>
+        <button class="btn" onclick="document.getElementById('importFile').click()">불러오기</button>
+        <input type="file" id="importFile" accept=".json" style="display:none" onchange="importJSON(event)" />
+        <button class="btn btn-danger" onclick="resetCurrentMonth()">초기화</button>
       </div>
     </header>
 
+    <!-- 대시보드: 계좌별 이체 합계 & 카테고리 비중 그래프 -->
     <div class="dashboard">
       <div class="card">
         <div class="card-title">
@@ -193,15 +366,20 @@
       </div>
     </div>
 
+    <!-- 상세 지출 표 -->
     <div class="card">
       <div class="table-toolbar">
         <div class="filter-group">
           <strong>지출 상세 내역</strong>
-          <select id="filterCategory"><option value="ALL">전체 대분류</option></select>
-          <select id="filterAccount"><option value="ALL">전체 출금계좌/카드</option></select>
-          <input type="text" id="searchInput" placeholder="항목/카드 검색..." />
+          <select id="filterCategory" onchange="renderTable()">
+            <option value="ALL">전체 대분류</option>
+          </select>
+          <select id="filterAccount" onchange="renderTable()">
+            <option value="ALL">전체 출금계좌/카드</option>
+          </select>
+          <input type="text" id="searchInput" placeholder="항목/카드 검색..." oninput="renderTable()" />
         </div>
-        <button class="btn btn-primary" id="addRowBtn">+ 항목 추가</button>
+        <button class="btn btn-primary" onclick="addRow()">+ 항목 추가</button>
       </div>
 
       <div class="table-container">
@@ -225,7 +403,8 @@
       </div>
       <p class="helper-text">
         * 왼쪽 <strong>⠿</strong> 손잡이를 드래그하면 항목 순서를 바꿀 수 있습니다.<br/>
-        * 수정 내용은 Firebase에 저장되어 같은 링크를 연 친구 화면에도 반영됩니다.
+        * 모든 표의 셀을 클릭하여 바로 수정할 수 있으며, 수정 내용은 브라우저에 자동으로 저장됩니다.<br/>
+        * <strong>출금계좌/카드</strong> 칸에 같은 이름을 입력하면 상단 '계좌별 이체 필요 합계'에 자동으로 합산됩니다.
       </p>
     </div>
   </div>
@@ -233,35 +412,27 @@
   <dialog id="accountDialog" class="account-dialog" aria-labelledby="dialogTitle">
     <div class="dialog-head">
       <span id="dialogTitle"></span>
-      <button type="button" id="closeDialogBtn" aria-label="닫기">✕</button>
+      <button type="button" aria-label="닫기" onclick="this.closest('dialog').close()">✕</button>
     </div>
     <div class="dialog-total" id="dialogTotal"></div>
     <ul class="dialog-list" id="dialogList"></ul>
   </dialog>
 
-  <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-    import { getDatabase, ref, set, onValue } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
-
-    const firebaseConfig = {
-      apiKey: "AIzaSyBTfPZoGnu30KKFf3u7LMyA_920-jUwFwM",
-      authDomain: "finance-report-256d2.firebaseapp.com",
-      databaseURL: "https://finance-report-256d2-default-rtdb.firebaseio.com",
-      projectId: "finance-report-256d2",
-      storageBucket: "finance-report-256d2.firebasestorage.app",
-      messagingSenderId: "319793116596",
-      appId: "1:319793116596:web:a0ea5555ec446cb90beee1"
-    };
-
-    const app = initializeApp(firebaseConfig);
-    const db = getDatabase(app);
-
+  <script>
     const CATEGORIES = ["보험", "저축", "주거", "통신", "교통", "생활", "교육", "용돈", "경조사비"];
     const CAT_COLORS = {
-      "보험": "#6366f1", "저축": "#10b981", "주거": "#f59e0b", "통신": "#0ea5e9",
-      "교통": "#a855f7", "생활": "#f43f5e", "교육": "#14b8a6", "용돈": "#f97316", "경조사비": "#64748b"
+      "보험": "#6366f1",
+      "저축": "#10b981",
+      "주거": "#f59e0b",
+      "통신": "#0ea5e9",
+      "교통": "#a855f7",
+      "생활": "#f43f5e",
+      "교육": "#14b8a6",
+      "용돈": "#f97316",
+      "경조사비": "#64748b"
     };
 
+    // 사용자가 제공한 초기 지출 항목 세팅
     const DEFAULT_ITEMS = [
       {"category": "보험", "item": "NH생명&종신보험(P)", "amount": 107000, "account": "농협 296", "card": "박소연", "payDay": "25일", "memo": "", "done": false},
       {"category": "보험", "item": "흥국화재 실비(P)", "amount": 30000, "account": "농협 296", "card": "박소연", "payDay": "25일", "memo": "", "done": false},
@@ -309,72 +480,41 @@
     ];
 
     let chartInstance = null;
-    let currentData = [];
-    let unsubscribe = null;
-    let seededMonths = new Set();
-
     const monthPicker = document.getElementById("monthPicker");
-    const syncStatus = document.getElementById("syncStatus");
-    const expenseBody = document.getElementById("expenseBody");
-    const accountDialog = document.getElementById("accountDialog");
-
     const now = new Date();
     monthPicker.value = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}`;
 
-    function getMonthRef() {
-      return ref(db, `months/${monthPicker.value}`);
+    let currentData = [];
+
+    function getStorageKey() {
+      return `couple_fixed_expenses_${monthPicker.value}`;
     }
 
-    function setStatus(msg, isError = false) {
-      syncStatus.textContent = msg;
-      syncStatus.style.color = isError ? "var(--danger)" : "var(--success)";
-    }
-
-    async function saveData() {
-      try {
-        setStatus("저장 중...");
-        await set(getMonthRef(), currentData);
-        setStatus("실시간 동기화됨");
-      } catch (err) {
-        console.error(err);
-        setStatus("저장 실패 (DB 규칙/네트워크 확인)", true);
+    function loadMonthData() {
+      const saved = localStorage.getItem(getStorageKey());
+      if (saved) {
+        currentData = JSON.parse(saved);
+      } else {
+        currentData = DEFAULT_ITEMS.map((item, idx) => ({ id: Date.now() + idx, ...item }));
+        saveData();
       }
+      initFilters();
+      renderAll();
     }
 
-    function subscribeMonth() {
-      if (unsubscribe) unsubscribe();
-      const monthKey = monthPicker.value;
-      const monthRef = getMonthRef();
-      setStatus("불러오는 중...");
-
-      unsubscribe = onValue(monthRef, async (snapshot) => {
-        const val = snapshot.val();
-        if (Array.isArray(val)) {
-          currentData = val;
-          updateAccountFilter();
-          renderAll();
-          setStatus("실시간 동기화됨");
-        } else if (!seededMonths.has(monthKey)) {
-          seededMonths.add(monthKey);
-          currentData = DEFAULT_ITEMS.map((item, idx) => ({ id: Date.now() + idx, ...item }));
-          updateAccountFilter();
-          renderAll();
-          await saveData();
-        } else {
-          currentData = [];
-          updateAccountFilter();
-          renderAll();
-          setStatus("실시간 동기화됨");
-        }
-      }, (err) => {
-        console.error(err);
-        setStatus("연결 오류 (Realtime DB 규칙 확인)", true);
-      });
+    function saveData() {
+      localStorage.setItem(getStorageKey(), JSON.stringify(currentData));
     }
 
-    function formatWon(num) { return Number(num || 0).toLocaleString("ko-KR") + "원"; }
-    function formatComma(num) { return Number(num || 0).toLocaleString("ko-KR"); }
+    function formatWon(num) {
+      return Number(num || 0).toLocaleString("ko-KR") + "원";
+    }
 
+    function formatComma(num) {
+      return Number(num || 0).toLocaleString("ko-KR");
+    }
+
+    // 입력하는 동안 천 단위 쉼표를 넣고 커서 위치는 유지
     function formatAmountInput(el) {
       const digitsBefore = el.value.slice(0, el.selectionStart).replace(/\D/g, "").length;
       const digits = el.value.replace(/\D/g, "");
@@ -398,11 +538,15 @@
       const currentVal = accSelect.value;
       const accounts = [...new Set(currentData.map(d => (d.account || "미지정").trim()))].sort();
       accSelect.innerHTML = `<option value="ALL">전체 출금계좌/카드</option>` +
-        accounts.map(a => `<option value="${escapeHtml(a)}">${escapeHtml(a)}</option>`).join("");
+        accounts.map(a => `<option value="${a}">${a}</option>`).join("");
       if (accounts.includes(currentVal)) accSelect.value = currentVal;
     }
 
-    function renderAll() { renderSummary(); renderChart(); renderTable(); }
+    function renderAll() {
+      renderSummary();
+      renderChart();
+      renderTable();
+    }
 
     function renderSummary() {
       const grandTotal = currentData.reduce((sum, d) => sum + (Number(d.amount) || 0), 0);
@@ -416,7 +560,8 @@
         accountMap[acc].count += 1;
       });
 
-      document.getElementById("accountSummary").innerHTML = Object.entries(accountMap)
+      const container = document.getElementById("accountSummary");
+      container.innerHTML = Object.entries(accountMap)
         .sort((a, b) => b[1].total - a[1].total)
         .map(([acc, info]) => `
           <button type="button" class="account-item" data-account="${escapeHtml(acc)}" aria-haspopup="dialog">
@@ -439,8 +584,20 @@
           </div>
           <strong>${formatWon(d.amount)}</strong>
         </li>`).join("");
-      accountDialog.showModal();
+      document.getElementById("accountDialog").showModal();
     }
+
+    document.getElementById("accountSummary").addEventListener("click", e => {
+      const card = e.target.closest(".account-item");
+      if (card) openAccountDialog(card.dataset.account);
+    });
+
+    // 바깥(어두운 영역)을 누르면 닫기
+    document.getElementById("accountDialog").addEventListener("click", e => {
+      const box = e.currentTarget.getBoundingClientRect();
+      const outside = e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom;
+      if (e.target === e.currentTarget && outside) e.currentTarget.close();
+    });
 
     function renderChart() {
       const catTotals = {};
@@ -449,10 +606,18 @@
         catTotals[d.category] = (catTotals[d.category] || 0) + (Number(d.amount) || 0);
       });
 
-      const labels = [], values = [], colors = [];
+      const labels = [];
+      const values = [];
+      const colors = [];
       let total = 0;
+
       Object.entries(catTotals).forEach(([cat, val]) => {
-        if (val > 0) { labels.push(cat); values.push(val); colors.push(CAT_COLORS[cat] || "#94a3b8"); total += val; }
+        if (val > 0) {
+          labels.push(cat);
+          values.push(val);
+          colors.push(CAT_COLORS[cat] || "#94a3b8");
+          total += val;
+        }
       });
 
       const ctx = document.getElementById("categoryChart").getContext("2d");
@@ -461,21 +626,43 @@
       if (total === 0) {
         chartInstance = new Chart(ctx, {
           type: "doughnut",
-          data: { labels: ["금액을 입력하세요"], datasets: [{ data: [1], backgroundColor: ["#e2e8f0"] }] },
-          options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: "bottom" } } }
+          data: {
+            labels: ["금액을 입력하세요"],
+            datasets: [{ data: [1], backgroundColor: ["#e2e8f0"] }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { position: "bottom" } }
+          }
         });
         return;
       }
 
       chartInstance = new Chart(ctx, {
         type: "doughnut",
-        data: { labels, datasets: [{ data: values, backgroundColor: colors, borderWidth: 2, borderColor: "#ffffff" }] },
+        data: {
+          labels,
+          datasets: [{
+            data: values,
+            backgroundColor: colors,
+            borderWidth: 2,
+            borderColor: "#ffffff"
+          }]
+        },
         options: {
-          responsive: true, maintainAspectRatio: false,
+          responsive: true,
+          maintainAspectRatio: false,
           plugins: {
             legend: { position: "right" },
             tooltip: {
-              callbacks: { label: (c) => ` ${c.label}: ${formatWon(c.raw)} (${((c.raw / total) * 100).toFixed(1)}%)` }
+              callbacks: {
+                label: (ctx) => {
+                  const val = ctx.raw;
+                  const pct = ((val / total) * 100).toFixed(1);
+                  return ` ${ctx.label}: ${formatWon(val)} (${pct}%)`;
+                }
+              }
             }
           }
         }
@@ -487,6 +674,8 @@
       const filterAcc = document.getElementById("filterAccount").value;
       const query = document.getElementById("searchInput").value.trim().toLowerCase();
 
+      const tbody = document.getElementById("expenseBody");
+      // 같은 대분류끼리 모음 (대분류 순서는 처음 나온 순서, 그룹 안 순서는 그대로)
       const groupOrder = [...new Set(currentData.map(d => d.category))];
       currentData.sort((a, b) => groupOrder.indexOf(a.category) - groupOrder.indexOf(b.category));
 
@@ -500,24 +689,42 @@
         return matchCat && matchAcc && matchQuery;
       });
 
-      expenseBody.innerHTML = filtered.map((d, i) => `
-        <tr class="${d.done ? "done-row" : ""}" data-id="${d.id}" data-cat="${escapeHtml(d.category)}">
+      tbody.innerHTML = filtered.map((d, i) => `
+        <tr class="${d.done ? "done-row" : ""}" data-id="${d.id}" data-cat="${d.category}">
           <td class="drag-cell">
             <button type="button" class="drag-handle" title="드래그해서 순서 변경 (키보드: ↑↓)" aria-label="순서 변경">⠿</button>
           </td>
-          <td class="checkbox-cell"><input type="checkbox" data-field="done" ${d.done ? "checked" : ""} /></td>
+          <td class="checkbox-cell">
+            <input type="checkbox" ${d.done ? "checked" : ""} onchange="updateField(${d.id}, 'done', this.checked)" />
+          </td>
           <td>
-            <select class="cell-input badge cat-${escapeHtml(d.category)}" data-field="category">
+            <select class="cell-input badge cat-${d.category}" onchange="updateField(${d.id}, 'category', this.value)">
               ${CATEGORIES.map(c => `<option value="${c}" ${d.category === c ? "selected" : ""}>${c}</option>`).join("")}
             </select>
           </td>
-          <td><input type="text" class="cell-input" data-field="item" value="${escapeHtml(d.item)}" /></td>
-          <td><input type="text" inputmode="numeric" class="cell-input num" data-field="amount" value="${formatComma(d.amount)}" /></td>
-          <td><input type="text" class="cell-input" data-field="account" value="${escapeHtml(d.account)}" /></td>
-          <td><input type="text" class="cell-input" data-field="card" value="${escapeHtml(d.card)}" /></td>
-          <td><input type="text" class="cell-input" data-field="payDay" value="${escapeHtml(d.payDay)}" /></td>
-          <td><input type="text" class="cell-input" data-field="memo" value="${escapeHtml(d.memo)}" /></td>
-          <td style="text-align:center;"><button type="button" class="del-btn" data-action="delete" title="삭제">✕</button></td>
+          <td>
+            <input type="text" class="cell-input" value="${escapeHtml(d.item)}" onchange="updateField(${d.id}, 'item', this.value)" />
+          </td>
+          <td>
+            <input type="text" inputmode="numeric" class="cell-input num" value="${formatComma(d.amount)}"
+              oninput="formatAmountInput(this)"
+              onchange="updateField(${d.id}, 'amount', Number(this.value.replace(/,/g, '')) || 0)" />
+          </td>
+          <td>
+            <input type="text" class="cell-input" value="${escapeHtml(d.account)}" onchange="updateField(${d.id}, 'account', this.value)" />
+          </td>
+          <td>
+            <input type="text" class="cell-input" value="${escapeHtml(d.card)}" onchange="updateField(${d.id}, 'card', this.value)" />
+          </td>
+          <td>
+            <input type="text" class="cell-input" value="${escapeHtml(d.payDay)}" onchange="updateField(${d.id}, 'payDay', this.value)" />
+          </td>
+          <td>
+            <input type="text" class="cell-input" value="${escapeHtml(d.memo)}" onchange="updateField(${d.id}, 'memo', this.value)" />
+          </td>
+          <td style="text-align:center;">
+            <button class="del-btn" onclick="deleteRow(${d.id})" title="삭제">✕</button>
+          </td>
         </tr>
         ${filtered[i + 1]?.category === d.category ? "" : subtotalRow(d.category, filtered)}
       `).join("");
@@ -527,13 +734,14 @@
       const items = list.filter(d => d.category === category);
       const sum = items.reduce((acc, d) => acc + (Number(d.amount) || 0), 0);
       return `
-        <tr class="subtotal-row" data-subtotal="${escapeHtml(category)}">
-          <td colspan="4">${escapeHtml(category)} 소계 (${items.length}건)</td>
+        <tr class="subtotal-row" data-subtotal="${category}">
+          <td colspan="4">${category} 소계 (${items.length}건)</td>
           <td class="subtotal-amount">${formatWon(sum)}</td>
           <td colspan="5"></td>
         </tr>`;
     }
 
+    // 금액을 고치면 화면에 보이는 행 기준으로 소계만 다시 계산 (입력 커서 유지)
     function updateSubtotals() {
       document.querySelectorAll("#expenseBody tr[data-subtotal]").forEach(row => {
         const ids = [...document.querySelectorAll("#expenseBody tr[data-id]")]
@@ -546,14 +754,17 @@
 
     function escapeHtml(str) {
       return String(str || "")
-        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
     }
 
-    async function updateField(id, field, value) {
-      const target = currentData.find(d => String(d.id) === String(id));
+    function updateField(id, field, value) {
+      const target = currentData.find(d => d.id === id);
       if (!target) return;
       target[field] = value;
-      await saveData();
+      saveData();
       if (field === "account") updateAccountFilter();
       renderSummary();
       renderChart();
@@ -561,76 +772,64 @@
       else updateSubtotals();
     }
 
-    async function addRow() {
+    function addRow() {
       currentData.push({
-        id: Date.now(), category: "생활", item: "새 지출 항목", amount: 0,
-        account: "", card: "카드", payDay: "매월", memo: "", done: false
+        id: Date.now(),
+        category: "생활",
+        item: "새 지출 항목",
+        amount: 0,
+        account: "",
+        card: "카드",
+        payDay: "매월",
+        memo: "",
+        done: false
       });
-      await saveData();
+      saveData();
       updateAccountFilter();
       renderAll();
     }
 
-    async function deleteRow(id) {
+    function deleteRow(id) {
       if (!confirm("이 항목을 삭제할까요?")) return;
-      currentData = currentData.filter(d => String(d.id) !== String(id));
-      await saveData();
+      currentData = currentData.filter(d => d.id !== id);
+      saveData();
       updateAccountFilter();
       renderAll();
     }
 
-    async function moveRow(dragId, targetId, after) {
+    // ---- 행 순서 변경 (마우스·터치 공용) ----
+    const expenseBody = document.getElementById("expenseBody");
+
+    function moveRow(dragId, targetId, after) {
       if (dragId === targetId) return;
       const from = currentData.findIndex(d => String(d.id) === dragId);
       if (from < 0) return;
       const [moved] = currentData.splice(from, 1);
       const to = currentData.findIndex(d => String(d.id) === targetId);
       currentData.splice(to < 0 ? from : to + (after ? 1 : 0), 0, moved);
-      await saveData();
+      saveData();
       renderTable();
     }
-
-    expenseBody.addEventListener("input", e => {
-      const el = e.target;
-      if (el.dataset.field === "amount") formatAmountInput(el);
-    });
-
-    expenseBody.addEventListener("change", e => {
-      const el = e.target;
-      const row = el.closest("tr[data-id]");
-      if (!row || !el.dataset.field) return;
-      const field = el.dataset.field;
-      const value = field === "done"
-        ? el.checked
-        : field === "amount"
-          ? (Number(el.value.replace(/,/g, "")) || 0)
-          : el.value;
-      updateField(row.dataset.id, field, value);
-    });
-
-    expenseBody.addEventListener("click", e => {
-      const btn = e.target.closest("[data-action='delete']");
-      if (!btn) return;
-      const row = btn.closest("tr[data-id]");
-      if (row) deleteRow(row.dataset.id);
-    });
 
     expenseBody.addEventListener("pointerdown", e => {
       const handle = e.target.closest(".drag-handle");
       if (!handle || e.button !== 0) return;
       e.preventDefault();
       const dragId = handle.closest("tr").dataset.id;
+      // 입력 중이던 셀의 값을 먼저 저장
       if (document.activeElement) document.activeElement.blur();
       const rowOf = () => expenseBody.querySelector(`tr[data-id="${dragId}"]`);
       rowOf()?.classList.add("dragging");
       document.body.classList.add("sorting");
 
       let target = null, after = false, y = e.clientY;
+
       const clearMark = () => expenseBody.querySelectorAll(".drop-before, .drop-after")
         .forEach(r => r.classList.remove("drop-before", "drop-after"));
 
       const mark = () => {
         clearMark();
+        // 같은 대분류 안에서만 이동
         const cat = rowOf()?.dataset.cat;
         const rows = [...expenseBody.querySelectorAll("tr[data-id]")].filter(r => r.dataset.cat === cat);
         if (!rows.length) return;
@@ -640,6 +839,7 @@
         if (target.dataset.id !== dragId) target.classList.add(after ? "drop-after" : "drop-before");
       };
 
+      // 화면 위·아래 끝에 가까우면 자동 스크롤
       const timer = setInterval(() => {
         const step = y < 60 ? -12 : y > window.innerHeight - 60 ? 12 : 0;
         if (step) { window.scrollBy(0, step); mark(); }
@@ -674,74 +874,69 @@
       expenseBody.querySelector(`tr[data-id="${id}"] .drag-handle`).focus();
     });
 
-    document.getElementById("accountSummary").addEventListener("click", e => {
-      const card = e.target.closest(".account-item");
-      if (card) openAccountDialog(card.dataset.account);
-    });
-
-    document.getElementById("closeDialogBtn").addEventListener("click", () => accountDialog.close());
-    accountDialog.addEventListener("click", e => {
-      const box = e.currentTarget.getBoundingClientRect();
-      const outside = e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom;
-      if (e.target === e.currentTarget && outside) e.currentTarget.close();
-    });
-
-    document.getElementById("filterCategory").addEventListener("change", renderTable);
-    document.getElementById("filterAccount").addEventListener("change", renderTable);
-    document.getElementById("searchInput").addEventListener("input", renderTable);
-    document.getElementById("addRowBtn").addEventListener("click", addRow);
-
-    document.getElementById("resetBtn").addEventListener("click", async () => {
+    function resetCurrentMonth() {
       if (!confirm(`${monthPicker.value} 데이터를 기본 항목으로 초기화할까요?`)) return;
-      currentData = DEFAULT_ITEMS.map((item, idx) => ({ id: Date.now() + idx, ...item }));
-      await saveData();
-      updateAccountFilter();
-      renderAll();
-    });
+      localStorage.removeItem(getStorageKey());
+      loadMonthData();
+    }
 
-    document.getElementById("exportCsvBtn").addEventListener("click", () => {
+    function exportCSV() {
       const header = ["완료", "대분류", "소분류", "금액", "출금계좌/카드", "구분", "자동이체/결제일", "비고"];
       const rows = currentData.map(d => [
-        d.done ? "O" : "X", d.category, d.item, d.amount, d.account, d.card, d.payDay, d.memo
+        d.done ? "O" : "X",
+        d.category,
+        d.item,
+        d.amount,
+        d.account,
+        d.card,
+        d.payDay,
+        d.memo
       ].map(v => `"${String(v || "").replace(/"/g, '""')}"`).join(","));
-      const blob = new Blob(["\uFEFF" + [header.join(","), ...rows].join("\n")], { type: "text/csv;charset=utf-8;" });
+
+      const csv = "\uFEFF" + [header.join(","), ...rows].join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
-      a.href = url; a.download = `부부_고정지출_${monthPicker.value}.csv`; a.click();
+      a.href = url;
+      a.download = `부부_고정지출_${monthPicker.value}.csv`;
+      a.click();
       URL.revokeObjectURL(url);
-    });
+    }
 
-    document.getElementById("exportJsonBtn").addEventListener("click", () => {
+    function exportJSON() {
       const blob = new Blob([JSON.stringify(currentData, null, 2)], { type: "application/json" });
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
-      a.href = url; a.download = `부부_고정지출_백업_${monthPicker.value}.json`; a.click();
+      a.href = url;
+      a.download = `부부_고정지출_백업_${monthPicker.value}.json`;
+      a.click();
       URL.revokeObjectURL(url);
-    });
+    }
 
-    document.getElementById("importBtn").addEventListener("click", () => document.getElementById("importFile").click());
-    document.getElementById("importFile").addEventListener("change", async (event) => {
+    function importJSON(event) {
       const file = event.target.files[0];
       if (!file) return;
-      const text = await file.text();
-      try {
-        const parsed = JSON.parse(text);
-        if (Array.isArray(parsed)) {
-          currentData = parsed;
-          await saveData();
-          updateAccountFilter();
-          renderAll();
-          alert("데이터를 성공적으로 불러왔습니다.");
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (Array.isArray(parsed)) {
+            currentData = parsed;
+            saveData();
+            updateAccountFilter();
+            renderAll();
+            alert("데이터를 성공적으로 불러왔습니다.");
+          }
+        } catch (err) {
+          alert("올바른 JSON 파일이 아닙니다.");
         }
-      } catch {
-        alert("올바른 JSON 파일이 아닙니다.");
-      }
+      };
+      reader.readAsText(file);
       event.target.value = "";
-    });
+    }
 
-    monthPicker.addEventListener("change", subscribeMonth);
-    initFilters();
-    subscribeMonth();
+    monthPicker.addEventListener("change", loadMonthData);
+    loadMonthData();
   </script>
 </body>
 </html>
